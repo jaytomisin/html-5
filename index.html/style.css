@@ -1,0 +1,77 @@
+body {
+    background-color: rgb(224, 220, 220);
+    margin: 0;
+    padding: 0;
+    line-height: 20px;
+    font-family: arial;
+}
+div {
+    max-width: 960px;
+    margin-bottom: 0 auto;
+    padding: 20px;
+    text-align: center;
+}
+.skills{
+    background-color: aliceblue;
+    padding: 20px;
+    margin-bottom: 10px;
+}
+.projects{
+    background-color: beige;
+    padding: 20px;
+    margin-bottom: 10px;
+}
+.contacts{
+    background-color: turquoise;
+    padding: 20px;
+    margin-bottom: 10px;
+}
+.picture{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin: 20px;
+}
+.image{
+    max-width: 100%;
+    height: auto;
+}
+header{
+    background-color: antiquewhite;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: larger;
+}
+nav li a:hover {
+   list-style: none;
+    display: inline-block;
+    margin: 20px;
+    padding: 20px;
+    text-decoration: none;
+}
+h1,h2,h3{
+    font-size: medium;
+    margin-bottom: 20px;
+    text-align: left;
+}
+p{
+    font-size: medium;
+    margin-bottom: 20px;
+}
+ul{
+    margin-left: 20px;
+    padding-left: 20px;
+}
+div{
+    box-shadow: 20px;
+    padding: 20px;
+    display: inline-block;
+    text-align: left;
+}
+footer{
+    background-color: antiquewhite;
+    color: grey;
+    padding: 20px;
+    text-align: center;
+}
